@@ -1,0 +1,28 @@
+{
+  "format": "landscape",
+  "fps": 30,
+  "theme": {
+    "bg": "#0B1020",
+    "fg": "#F5F7FF",
+    "accent": "#FF7A1A",
+    "muted": "#8A93B2",
+    "font": "Inter, Helvetica, Arial, sans-serif"
+  },
+  "scenes": [
+    {
+      "type": "visual",
+      "name": "NuclearReactor",
+      "title": "How Does a Nuclear Reactor Make Power?",
+      "seconds": 26,
+      "captions": [
+        {"at": 3.0, "text": "Uranium atoms split in the fuel rods, releasing heat"},
+        {"at": 7.0, "text": "That heat boils water into steam"},
+        {"at": 10.5, "text": "Steam spins the turbine"},
+        {"at": 14.0, "text": "The generator turns spin into electricity"},
+        {"at": 18.0, "text": "Cooling water turns steam back into water"},
+        {"at": 22.0, "text": "A pump sends it back to the reactor"}
+      ]
+    },
+    {"type": "outro", "title": "Heat. Steam. Spin. Power.", "cta": "That plume is water vapour, not smoke", "seconds": 4}
+  ]
+}

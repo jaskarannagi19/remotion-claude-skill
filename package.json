@@ -1,0 +1,23 @@
+{
+  "name": "claude-explainer-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Prompt-to-animated-explainer videos with Claude Code + Remotion",
+  "scripts": {
+    "studio": "remotion studio",
+    "validate": "node scripts/validate.mjs",
+    "render": "npm run validate && remotion render Explainer out/explainer.mp4",
+    "render:vertical": "npm run validate && remotion render Explainer out/explainer-vertical.mp4 --props='{\"format\":\"vertical\"}'",
+    "still": "remotion still Explainer out/still.png"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.550",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.550"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.6.0"
+  }
+}
